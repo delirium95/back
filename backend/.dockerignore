@@ -1,0 +1,24 @@
+.venv/
+__pycache__/# Віртуальні середовища
+
+*.pyc
+*.pyo
+*.pyd
+
+*.log
+*.sqlite3
+*.DS_Store
+*.swp
+*.swo
+
+.git/
+.gitignore
+
+.cache/
+__pypackages__/
+dist/
+build/
+*.egg-info/
+
+.vscode/
+.idea/
